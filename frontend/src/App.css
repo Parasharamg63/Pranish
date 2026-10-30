@@ -1,0 +1,64 @@
+/* LifeDrop Application Styles */
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Responsive Utilities */
+@media (max-width: 900px) {
+  .desktop-nav {
+    display: none !important;
+  }
+
+  .mobile-menu-toggle {
+    display: flex !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+
+  .show-on-mobile-inline {
+    display: inline !important;
+  }
+}
+
+@media (min-width: 641px) {
+  .show-on-mobile-inline {
+    display: none !important;
+  }
+}
+
+/* Donors Grid Layout */
+.donors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 22px;
+}
+
+/* Empty State Card */
+.empty-state {
+  padding: 48px 24px;
+  text-align: center;
+  border-radius: 16px;
+  background-color: var(--bg-card);
+  border: 1px dashed var(--border-subtle);
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Animations */
+.fade-in {
+  animation: slideUpFade 0.35s ease forwards;
+}
